@@ -1,7 +1,8 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "changes": [
-    "Alltagsrichtwert angepasst",
-    "Automatische Trainingsenergie und Tagesmakros bleiben erhalten"
+    "Trainingsplanimport aus JSON und CSV",
+    "Vorschau mit Intervallprofilen und Konfliktschutz",
+    "JSON-Vorlage für externe Trainingsplanung"
   ]
 }
