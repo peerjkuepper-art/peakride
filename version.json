@@ -1,8 +1,9 @@
 {
-  "version": "1.2.2",
+  "version": "1.3.0",
   "changes": [
-    "Mehrere Radsportdisziplinen ohne Pflicht-Hauptziel",
-    "Automatische Berücksichtigung aller Rennen und A/B/C-Prioritäten",
-    "Regelbasierte Trainingsphasen aus Historie und Feedback"
+    "Übersichtliche Wochenkarten und Intervallprofile",
+    "Automatische Trainingsbasis aus aktueller Historie",
+    "Kontrollierte Neuplanung offener Auto-Einheiten",
+    "KI-Coach-Tab und FIT-Importfeld entfernt"
   ]
 }

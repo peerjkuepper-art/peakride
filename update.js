@@ -2,7 +2,7 @@
    or naturally after the last old client closes. No local-storage migrations here. */
 'use strict';
 (()=>{
- const VERSION='1.2.2';
+ const VERSION='1.3.0';
  const bar=document.getElementById('update-bar'), statusEl=document.getElementById('update-status'), checkBtn=document.getElementById('update-check'), applyBtn=document.getElementById('update-apply');
  let reg=null, checking=false, requested=false, remoteVersion=null, lastCheck=0, timer=null;
  const sw=navigator.serviceWorker;
@@ -21,7 +21,7 @@
  }catch(err){if(!showReady())status('Versionsprüfung nicht möglich · später erneut prüfen');}finally{checking=false;checkBtn.disabled=false}}
  bar.addEventListener('click',ev=>{if(ev.target.closest('button'))ev.stopPropagation()});
  checkBtn.addEventListener('click',()=>check(true));
- document.getElementById('update-backup').addEventListener('click',()=>{if(!D||busy||syncing||icuRunning){status('Bitte laufenden Vorgang beenden.');return}download('peakride-v122-vor-update-'+today+'.json',JSON.stringify(D,null,2));status('JSON-Sicherung zum Download bereitgestellt')});
+ document.getElementById('update-backup').addEventListener('click',()=>{if(!D||busy||syncing||icuRunning){status('Bitte laufenden Vorgang beenden.');return}download('peakride-v130-vor-update-'+today+'.json',JSON.stringify(D,null,2));status('JSON-Sicherung zum Download bereitgestellt')});
  applyBtn.addEventListener('click',()=>{if(requested)return;if(!D||busy||syncing||icuRunning){status('Speicherung oder Synchronisierung läuft · danach erneut versuchen');return}if(!confirm('PeakRide neu laden? Bitte vorher offene Eingaben speichern und weitere PeakRide-Fenster schließen. Gespeicherte Trainingsdaten bleiben erhalten.'))return;
    if(!reg?.waiting&&!(remoteVersion&&newer(remoteVersion,VERSION))){status('Noch kein Update bereit. Erneut prüfen.');return}
    requested=true;busy=true;applyBtn.disabled=true;status('Aktualisierung läuft …');
