@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
+  "version": "1.2.2",
   "changes": [
-    "Disziplin und Leistungsziele",
-    "Rennkalender im Trainingsplan",
-    "Vierwöchiger Zielplaner mit Vorschau"
+    "Mehrere Radsportdisziplinen ohne Pflicht-Hauptziel",
+    "Automatische Berücksichtigung aller Rennen und A/B/C-Prioritäten",
+    "Regelbasierte Trainingsphasen aus Historie und Feedback"
   ]
 }
