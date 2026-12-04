@@ -1,8 +1,8 @@
 {
   "version": "1.4.0",
   "changes": [
-    "Trainingsplanimport aus JSON und CSV",
-    "Vorschau mit Intervallprofilen und Konfliktschutz",
-    "JSON-Vorlage für externe Trainingsplanung"
+    "Coach Sync: private Google-Tabelle als Trainingswarteschlange",
+    "Vorschau, optionale automatische Übernahme und Rückgängig",
+    "Konfliktschutz für bestehende und absolvierte Einheiten"
   ]
 }
